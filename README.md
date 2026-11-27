@@ -70,4 +70,3 @@ Open `index.html` in your preferred web browser.
 ---
 
 Developed with HTML, CSS, and JavaScript.
-g
